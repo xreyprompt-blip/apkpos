@@ -1,0 +1,10 @@
+{
+  "version": "261229-123209",
+  "versionCode": 62857929,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkpos/releases/download/v261229-123209/nzblazor-update.enc",
+  "changelog": "• Menambahkan fitur cek dan update aplikasi langsung dari menu samping dan halaman login",
+  "commit": "34e2e77",
+  "publishedAt": "2026-12-29T12:37:29+07:00",
+  "sha256": "67d93d638df5e9c378900e26ccb5ea8728d2a49fe2229bbc19596aaed6824529",
+  "size": 36292180
+}
