@@ -1,10 +1,10 @@
 {
-  "version": "261229-123209",
-  "versionCode": 62857929,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkpos/releases/download/v261229-123209/nzblazor-update.enc",
-  "changelog": "• Menambahkan fitur cek dan update aplikasi langsung dari menu samping dan halaman login",
-  "commit": "34e2e77",
-  "publishedAt": "2026-12-29T12:40:09+07:00",
-  "sha256": "67d93d638df5e9c378900e26ccb5ea8728d2a49fe2229bbc19596aaed6824529",
-  "size": 36292180
+  "version": "261230-183130",
+  "versionCode": 62965890,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkpos/releases/download/v261230-183130/nzblazor-update.enc",
+  "changelog": "• <b>[Baru]</b> Menambahkan catatan harian pada halaman Pengeluaran<br/>• <b>[Baru]</b> Menambahkan fitur ajukan batal transaksi terbayar via WhatsApp di riwayat Penjualan<br/>• <b>[Baru]</b> Perbaikan tutup kasir agar tidak error saat pengaturan laporan belum diisi<br/>• Menambahkan fitur cek dan update aplikasi langsung dari menu samping dan halaman login",
+  "commit": "2be4613",
+  "publishedAt": "2026-12-30T18:34:25+07:00",
+  "sha256": "52e1c6d37b32c8b71c8cf74eda003474e4280efcbbb28d75b171d5a14fc7ed6b",
+  "size": 35942836
 }
