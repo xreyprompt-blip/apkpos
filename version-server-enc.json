@@ -1,10 +1,10 @@
 {
-  "version": "261230-185927",
-  "versionCode": 62967567,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkpos/releases/download/server-v261230-185927/nzblazor-server-update.enc",
-  "changelog": "• Menambahkan nama hari Indonesia di seluruh tampilan tanggal dan hasil export Excel<br/>• Menambahkan fitur pencarian pada combobox Karyawan<br/>• Menambahkan hitung ulang saldo Kas Kantor otomatis berantai beserta peringatan perubahan<br/>• Menampilkan catatan harian pengeluaran dari kasir di menu Pengeluaran dan Kas<br/>• Menambahkan fitur ACC pembatalan transaksi terbayar dan pengaturan No. WhatsApp<br/>• Menambahkan fitur cek dan update otomatis server langsung dari aplikasi",
-  "commit": "9bb0133",
-  "publishedAt": "2026-12-30T18:59:47+07:00",
-  "sha256": "8548e7fab77ba08b816853b1cd3b9ffba397f9b9785112ffed4001773fba6a39",
-  "size": 6415732
+  "version": "261231-005540",
+  "versionCode": 62988940,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkpos/releases/download/server-v261231-005540/nzblazor-server-update.enc",
+  "changelog": "• <b>[Baru]</b> Mengurutkan daftar Produk berdasarkan nama (A-Z)<br/>• <b>[Baru]</b> Menambahkan fitur pencarian Karyawan lintas semua lapak lengkap dengan info lapaknya<br/>• <b>[Baru]</b> Menambahkan filter nota 1 Jenis Barang di Detail Penjualan<br/>• Menambahkan nama hari Indonesia di seluruh tampilan tanggal dan hasil export Excel<br/>• Menambahkan fitur pencarian pada combobox Karyawan<br/>• Menambahkan hitung ulang saldo Kas Kantor otomatis berantai beserta peringatan perubahan<br/>• Menampilkan catatan harian pengeluaran dari kasir di menu Pengeluaran dan Kas<br/>• Menambahkan fitur ACC pembatalan transaksi terbayar dan pengaturan No. WhatsApp<br/>• Menambahkan fitur cek dan update otomatis server langsung dari aplikasi",
+  "commit": "5d0c2ac",
+  "publishedAt": "2026-12-31T00:56:06+07:00",
+  "sha256": "4c16ebb8fd4b1ca3b1dddfc3fa9a9d43b4c3336c99fb5b994da533fc3fbe7210",
+  "size": 6420852
 }
